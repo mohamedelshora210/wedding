@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <title>Engagement · Mohamed &amp; Miryam</title>
+</head>
+<body>
+    
+    <!-- زر تشغيل وكتم الصوت -->
+    <button class="music-btn" id="musicBtn" aria-label="Toggle Music" title="تشغيل / كتم الموسيقى">
+      <svg class="music-icon icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07" class="wave-1"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14" class="wave-2"></path>
+      </svg>
+      <svg class="music-icon icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="22" y1="9" x2="16" y2="15"></line>
+        <line x1="16" y1="9" x2="22" y2="15"></line>
+      </svg>
+    </button>
+
+    <!-- غلاف الدعوة الافتتاحي الفاخر -->
+    <div class="invitation-overlay" id="invitationOverlay">
+      <div class="overlay-inner">
+        <div class="wax-seal">
+          <span class="seal-initials">M &amp; M</span>
+        </div>
+        <p class="overlay-eyebrow">The Engagement Of</p>
+        <h2 class="overlay-names">Mohamed &amp; Miryam</h2>
+        <p class="overlay-date">Sunday, Nov 15 · 2026</p>
+        <button class="open-card-btn" id="openCardBtn">
+          <span>Open Invitation</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- عنصر الصوت -->
+    <audio id="bgMusic" src="./audio/audio.mp3" loop preload="auto"></audio>
+
+    <div class="page" id="mainPage">
+  <article class="card">
+    <p class="eyebrow">Save the date</p>
+    
+    <h1 class="names">Mohamed &amp; Miryam</h1>
+    
+    <p class="date">Sunday, Nov 15 · 2026</p>
+    
+    <div class="countdown" id="countdown">
+      <div class="unit">
+        <span class="number" id="days">000</span>
+        <span class="label">Days</span>
+      </div>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="unit">
+        <span class="number" id="hours">00</span>
+        <span class="label">Hours</span>
+      </div>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="unit">
+        <span class="number" id="minutes">00</span>
+        <span class="label">Minutes</span>
+      </div>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="unit">
+        <span class="number" id="seconds">00</span>
+        <span class="label">Seconds</span>
+      </div>
+    </div>
+    
+    <p class="message" id="message" >We will get engaged <span class="animation">💍</span></p>
+  </article>
+  
+</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
